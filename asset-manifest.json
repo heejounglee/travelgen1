@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/travelgen1/static/css/main.8639a415.css",
+    "main.js": "/travelgen1/static/js/main.04bca1bf.js",
+    "static/media/myphoto.jpg": "/travelgen1/static/media/myphoto.d627562dcf27aa5407bc.jpg",
+    "static/media/Hakgyoansim_BandalOTFL.otf": "/travelgen1/static/media/Hakgyoansim_BandalOTFL.318264271906e1d7ded0.otf",
+    "static/media/paris.jpg": "/travelgen1/static/media/paris.b30e5da170587ff26e98.jpg",
+    "static/media/myicon.png": "/travelgen1/static/media/myicon.da6ebb8481464f7a1903.png",
+    "static/media/explr.png": "/travelgen1/static/media/explr.9efe3da4dd4d4a91cb3d.png",
+    "static/media/home.png": "/travelgen1/static/media/home.dd94e9ef73e3a6e5f2a3.png",
+    "static/media/roma.jfif": "/travelgen1/static/media/roma.1fbbd5909c147ed28b70.jfif",
+    "static/media/hongkong.jfif": "/travelgen1/static/media/hongkong.d12b0dcb165b049856a2.jfif",
+    "static/media/japan.jfif": "/travelgen1/static/media/japan.82b6c533c9ae3cc1a391.jfif",
+    "static/media/prefer.png": "/travelgen1/static/media/prefer.8702b8239b33de18624f.png",
+    "static/media/set.png": "/travelgen1/static/media/set.90aa7f4ab2fce470294a.png",
+    "static/media/jeju.jfif": "/travelgen1/static/media/jeju.1636d7c0890b37b6d169.jfif",
+    "static/media/me.png": "/travelgen1/static/media/me.33e7df0963941edbeb70.png",
+    "static/media/busan.jfif": "/travelgen1/static/media/busan.d17351269d29b16e0eff.jfif",
+    "static/media/bali.jfif": "/travelgen1/static/media/bali.738c286c02e78039dce3.jfif",
+    "static/media/santorini2.jfif": "/travelgen1/static/media/santorini2.b3bcd7930769712af333.jfif",
+    "static/media/moldiv.jfif": "/travelgen1/static/media/moldiv.c758c60032df7e3af787.jfif",
+    "static/media/island.jfif": "/travelgen1/static/media/island.0b134064dd54d6a47b59.jfif",
+    "index.html": "/travelgen1/index.html",
+    "main.8639a415.css.map": "/travelgen1/static/css/main.8639a415.css.map",
+    "main.04bca1bf.js.map": "/travelgen1/static/js/main.04bca1bf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8639a415.css",
+    "static/js/main.04bca1bf.js"
+  ]
+}
